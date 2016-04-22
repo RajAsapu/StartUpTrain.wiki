@@ -40,7 +40,7 @@ shared in the group---plan would be followed by Master to train trainee---> Here
              8.Add achievements
              9.Add categories to be trainee/trainer
 
-      ### Common actions
+       ### Common actions
              1.Sign up for the application
              2.Forgot password
              3.Change password
