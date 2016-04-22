@@ -16,7 +16,7 @@ shared in the group---plan would be followed by Master to train trainee---> Here
 
 ## User Stories:
       
-     ### Trainee actions
+     Trainee actions
               1.Choose a category for training
               2.Select the period of training required
               3.View Mentors available in a category
@@ -29,7 +29,7 @@ shared in the group---plan would be followed by Master to train trainee---> Here
               10.Take Notes
               11. Request review
               
-     ### Master actions
+     Master actions
              1.Train your trainee
              2.View training requests
              3.Suggestions for a trainee
@@ -40,7 +40,7 @@ shared in the group---plan would be followed by Master to train trainee---> Here
              8.Add achievements
              9.Add categories to be trainee/trainer
 
-       ### Common actions
+       Common actions
              1.Sign up for the application
              2.Forgot password
              3.Change password
