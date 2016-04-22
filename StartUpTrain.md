@@ -29,7 +29,7 @@ shared in the group---plan would be followed by Master to train trainee---> Here
               10.Take Notes
               11. Request review
               
-     ### Trainer actions
+     ### Master actions
              1.Train your trainee
              2.View training requests
              3.Suggestions for a trainee
